@@ -1,0 +1,7 @@
+[project]
+name = "visualize-array"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "textual>=8.2.8",
+]

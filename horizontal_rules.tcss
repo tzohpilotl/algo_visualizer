@@ -1,0 +1,79 @@
+Screen {
+    align: center top;
+    overflow-y: auto;
+}
+
+#panels {
+    height: auto;
+}
+
+ArrayPanel {
+    width: 1fr;
+    height: auto;
+    padding: 0 1;
+}
+
+.row {
+    height: 3;
+    width: auto;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.box {
+    width: 5;
+    border: solid green;
+    border-subtitle-align: center;
+}
+
+Static {
+    content-align: center middle;
+}
+
+#result-title {
+    height: 1;
+    margin: 1 1 0 1;
+    content-align: left middle;
+    text-style: bold;
+}
+
+#result {
+    margin: 0 1;
+}
+
+#error {
+    height: auto;
+    margin: 0 1;
+    content-align: left top;
+}
+
+#source-box {
+    height: auto;
+    max-height: 21;
+    margin: 1 1 0 1;
+    padding: 0 1;
+    border: round $primary;
+}
+
+#source-box:focus {
+    border: heavy $accent;
+    border-title-color: $accent;
+    border-subtitle-color: $accent;
+    border-title-style: bold;
+}
+
+#source {
+    height: auto;
+    content-align: left top;
+}
+
+#steps {
+    height: auto;
+    margin: 1 1 0 1;
+    content-align: left top;
+}
+
+#picker {
+    width: 40;
+    margin: 1 1 0 1;
+}
